@@ -223,4 +223,4 @@ def train_model(model, train_loader, test_loader, loss_fn, optimizer, epochs=3):
 
 
 ## RESULT
-Include your result here
+Thus, a 2-layer Recurrent Neural Network (RNN) model was successfully implemented and trained for 50 epochs using PyTorch to predict stock prices from historical closing data. Upon evaluation, the model effectively captured the overall price trend on the test dataset, achieving a final predicted closing price of 1107.80 against the actual closing price of 1115.65.
